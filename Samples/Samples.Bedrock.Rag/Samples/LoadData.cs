@@ -83,10 +83,10 @@ namespace Samples.Bedrock.Rag.Samples
         {
             ConcurrentBag<ParagraphEmbeddingInfo> embeddingBag = new ConcurrentBag<ParagraphEmbeddingInfo>();
 
-#pragma warning disable SKEXP0055 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
+#pragma warning disable SKEXP0050 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
             List<string> lines = TextChunker.SplitPlainTextLines(content, 100);
             List<string> paragraphList = TextChunker.SplitPlainTextParagraphs(lines, 500);
-#pragma warning restore SKEXP0055 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
+#pragma warning restore SKEXP0050 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
 
             var parallelOption = new ParallelOptions { MaxDegreeOfParallelism = 10 };
 
