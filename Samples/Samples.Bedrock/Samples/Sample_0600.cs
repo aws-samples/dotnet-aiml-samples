@@ -25,10 +25,10 @@ namespace Samples.Bedrock.Samples
             string bookPath = @"C:\Temp\SampleData\Dickens\Oliver Twist.txt";
             string bookContent = File.ReadAllText(bookPath);
 
-#pragma warning disable SKEXP0055 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
+#pragma warning disable SKEXP0050 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
             List<string> lines = TextChunker.SplitPlainTextLines(bookContent, 100);
             List<string> paragraphList = TextChunker.SplitPlainTextParagraphs(lines, 2000);
-#pragma warning restore SKEXP0055 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
+#pragma warning restore SKEXP0050 // Type is for evaluation purposes only and is subject to change or removal in future updates. 
 
             List<ParagraphEmbeddingInfo> paragraphEmbedding = GetEmbeddings(paragraphList);
             SaveEmbeddingToDB("Oliver Twist", paragraphEmbedding);
